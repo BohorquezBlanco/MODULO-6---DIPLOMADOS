@@ -1,0 +1,4 @@
+{
+  "/users/*": "/users/$1",
+  "/posts/*": "/posts/$1"
+}
