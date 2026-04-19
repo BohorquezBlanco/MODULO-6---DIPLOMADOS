@@ -1,4 +1,4 @@
-# 📝 Proyecto TODO - Vue 3 + JSON Server Auth
+# 📝 Proyecto DIPLOMADO - Vue 3 + JSON Server Auth
 
 ## 📌 Descripción
 
@@ -28,15 +28,21 @@ La aplicación permite realizar operaciones CRUD, autenticación de usuarios y c
 - Manejo de token (JWT)
 - Protección de rutas
 
-### 📋 Gestión de tareas (TODO)
-- Crear tarea
-- Listar tareas
-- Editar tarea
-- Eliminar tarea
+### 📋 Gestión de Diplomado(TODO)
+- Crear Diplomado
+- Listar Diplomado
+- Editar Diplomado
+- Eliminar Diplomado
+
+### 📋 Gestión de Modulos(TODO)
+- Crear Modulo
+- Listar Modulo
+- Editar Modulo
+- Eliminar Modulo
 
 
 ### 🔎 Búsqueda y filtros
-- Buscador de tareas por titulo y contenido
+- Buscador de tareas por Diplomado y por fecha en tiempo real
 - Filtro por completado
 
 ### 🧭 Navegación
